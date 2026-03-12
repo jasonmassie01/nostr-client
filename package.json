@@ -1,0 +1,22 @@
+{
+  "name": "nostr-client",
+  "version": "1.0.0",
+  "description": "Nostr CLI client",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "npx ts-node src/index.ts"
+  },
+  "dependencies": {
+    "@types/ws": "^8.18.1",
+    "dotenv": "^16.4.7",
+    "nostr-tools": "^2.10.4",
+    "ws": "^8.19.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.0",
+    "typescript": "^5.7.3"
+  }
+}
